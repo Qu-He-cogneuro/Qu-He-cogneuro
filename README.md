@@ -1,6 +1,6 @@
 # Qu He
 
-PhD student in cognitive neuroscience at Leipzig University, in cooperation with the Max Planck Institute for Human Cognitive and Brain Sciences. My projects ask whether models of brain organisation and dynamics hold up on held-out data and under adversarial controls. Teaching assistant at Neuromatch Academy (computational neuroscience 2025, deep learning 2026).
+Talking to the brain and dissecting how they respond
 
 ## Repositories
 
