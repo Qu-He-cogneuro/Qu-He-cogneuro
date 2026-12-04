@@ -11,6 +11,7 @@ Talking to the brains and dissecting how they respond
 | [task-geometry-validation](https://github.com/Qu-He-cogneuro/task-geometry-validation) | Is cognitive task geometry low-dimensional? | Representational similarity with run-balanced nulls, held-out participants, replication in a second dataset · Python, MATLAB/SPM |
 | [executive-network-borders](https://github.com/Qu-He-cogneuro/executive-network-borders) | Do published executive-function targets act as stable, function-specific locations? | Command-line package for CIFTI task and resting-state analysis; HCP and AABC data; SLURM workflows · Python |
 | [rest-task-brain-states](https://github.com/Qu-He-cogneuro/rest-task-brain-states) | Do brain states found at rest recur during tasks? | Neuromatch Academy 2024 group project: Bayesian switching dynamical systems on HCP rest and task fMRI (339 participants); states checked against the task design; a toolbox patch for 400,000-frame data · MATLAB, Python |
+| [dwell-times-and-drug-effects](https://github.com/Qu-He-cogneuro/dwell-times-and-drug-effects) | Do smartphone lock and unlock episodes have memory, and which drug effects on effort can a study design recover? | College Experience Study (215 students, 33 million log rows): Weibull dwell-time models validated on later data, lagged within-person EMA predictors; parameter recovery for haloperidol and biperiden effects on effort and delay discounting · R |
 
 ## Publication
 
