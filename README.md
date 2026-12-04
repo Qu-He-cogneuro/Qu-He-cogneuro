@@ -10,6 +10,7 @@ Talking to the brain and dissecting how they respond
 | [latent-dynamics-validation](https://github.com/Qu-He-cogneuro/latent-dynamics-validation) | Do latent states in task fMRI replicate? | Hidden Markov model written from scratch vs switching linear dynamical systems; nested participant-held-out folds and reproducibility criteria · Python, Julia |
 | [task-geometry-validation](https://github.com/Qu-He-cogneuro/task-geometry-validation) | Is cognitive task geometry low-dimensional? | Representational similarity with run-balanced nulls, held-out participants, replication in a second dataset · Python, MATLAB/SPM |
 | [executive-network-borders](https://github.com/Qu-He-cogneuro/executive-network-borders) | Do published executive-function targets act as stable, function-specific locations? | Command-line package for CIFTI task and resting-state analysis; HCP and AABC data; SLURM workflows · Python |
+| [rest-task-brain-states](https://github.com/Qu-He-cogneuro/rest-task-brain-states) | Do brain states found at rest recur during tasks? | Neuromatch Academy 2024 group project: Bayesian switching dynamical systems on HCP rest and task fMRI (339 participants); states checked against the task design; a toolbox patch for 400,000-frame data · MATLAB, Python |
 
 ## Publication
 
