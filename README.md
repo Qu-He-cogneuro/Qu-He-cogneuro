@@ -1,6 +1,6 @@
 # Qu He
 
-Talking to the brain and dissecting how they respond
+Talking to the brains and dissecting how they respond
 
 ## Repositories
 
